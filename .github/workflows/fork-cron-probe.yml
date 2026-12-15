@@ -7,6 +7,8 @@ name: Fork · cron probe
 
 on:
   workflow_dispatch:
+  push:
+    branches: [my-main]
   schedule:
     - cron: '*/5 * * * *'
 
